@@ -6,6 +6,8 @@ dependencies = [
     "torch>=2.2",
     "numpy>=1.26",
     "tqdm>=4.66",
+    "matplotlib>=3.8",
+    "wordfreq>=3.0",
 ]
 
 [project.scripts]
