@@ -1,0 +1,15 @@
+[project]
+name = "syllabify"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+]
+
+[project.scripts]
+syllables-predict = "predict:main"
+
+[tool.uv]
+dev-dependencies = []
