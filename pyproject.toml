@@ -11,5 +11,5 @@ dependencies = [
 [project.scripts]
 syllables-predict = "predict:main"
 
-[tool.uv]
-dev-dependencies = []
+[dependency-groups]
+dev = []

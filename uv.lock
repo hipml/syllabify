@@ -384,7 +384,7 @@ wheels = [
 ]
 
 [[package]]
-name = "syllables"
+name = "syllabify"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
